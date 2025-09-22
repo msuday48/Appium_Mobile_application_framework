@@ -1,0 +1,23 @@
+<suite name="Suite">
+<groups>
+<run>
+<include name="Smoke"/>
+</run>
+</groups>
+<listeners>
+<listener class-name="TestUtils.Listeners"/>
+</listeners>
+<test thread-count="5" name="End to end Framework Test">
+<classes>
+<class name="Android_Tests.eCommerce_tc_4_Hybrid"/>
+</classes>
+</test>
+<!--  Test  -->
+<test thread-count="5" name="Error Validations Test">
+<classes>
+<class name="Android_Tests.eCommerce_test_2"/>
+</classes>
+</test>
+
+</suite>
+<!--  Suite  -->

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="3" passed="0" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-12T02:25:59 IST" name="Suite" finished-at="2025-09-12T02:27:33 IST" duration-ms="94039">
+    <groups>
+      <group name="Smoke">
+        <method signature="eCommerce_tc_4_Hybrid.FillForm(java.util.HashMap)[pri:0, instance:Android_Tests.eCommerce_tc_4_Hybrid@6f19ac19]" name="FillForm" class="Android_Tests.eCommerce_tc_4_Hybrid"/>
+      </group> <!-- Smoke -->
+    </groups>
+    <test started-at="2025-09-12T02:25:59 IST" name="End to end Framework Test" finished-at="2025-09-12T02:26:45 IST" duration-ms="46017">
+      <class name="Android_Tests.eCommerce_tc_4_Hybrid">
+        <test-method is-config="true" signature="configureAppium()[pri:0, instance:Android_Tests.eCommerce_tc_4_Hybrid@6f19ac19]" started-at="2025-09-12T02:25:59 IST" name="configureAppium" finished-at="2025-09-12T02:26:45 IST" duration-ms="45750" status="FAIL">
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: An unknown server-side error occurred while processing the command. Original error: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: 'DESKTOP-JHNMD52', ip: '192.168.7.2'
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:adbExecTimeout: 60000, appium:app: C:\Users\ASUS\Desktop\E_com..., appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:deviceName: Pixel_9a, appium:uiautomator2ServerLaunchTimeout: 60000, platformName: ANDROID}]}]
+Capabilities {appium:adbExecTimeout: 60000, appium:app: C:\Users\ASUS\Desktop\E_com..., appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:deviceName: Pixel_9a, appium:uiautomator2ServerLaunchTimeout: 60000, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: An unknown server-side error occurred while processing the command. Original error: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: 'DESKTOP-JHNMD52', ip: '192.168.7.2'
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:adbExecTimeout: 60000, appium:app: C:\Users\ASUS\Desktop\E_com..., appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:deviceName: Pixel_9a, appium:uiautomator2ServerLaunchTimeout: 60000, platformName: ANDROID}]}]
+Capabilities {appium:adbExecTimeout: 60000, appium:app: C:\Users\ASUS\Desktop\E_com..., appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:deviceName: Pixel_9a, appium:uiautomator2ServerLaunchTimeout: 60000, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:75)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:61)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:174)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at TestUtils.Android_BaseTest.configureAppium(Android_BaseTest.java:61)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.TestRunner.invokeTestConfigurations(TestRunner.java:657)
+at org.testng.TestRunner.beforeRun(TestRunner.java:646)
+at org.testng.TestRunner.run(TestRunner.java:612)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configureAppium -->
+        <test-method signature="FillForm(java.util.HashMap)[pri:0, instance:Android_Tests.eCommerce_tc_4_Hybrid@6f19ac19]" started-at="2025-09-12T02:26:45 IST" name="FillForm" data-provider="getData" finished-at="2025-09-12T02:26:45 IST" duration-ms="0" status="FAIL">
+          <exception class="java.lang.RuntimeException">
+            <message>
+              <![CDATA[java.nio.file.NoSuchFileException: C:\Users\ASUS\Desktop\E_commerce_appium_framework\src\test\java\org\rahulshettyacademy\testData\eCommerce.json]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.RuntimeException: java.nio.file.NoSuchFileException: C:\Users\ASUS\Desktop\E_commerce_appium_framework\src\test\java\org\rahulshettyacademy\testData\eCommerce.json
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodNoCheckedException(MethodInvocationHelper.java:58)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeDataProvider(MethodInvocationHelper.java:159)
+at org.testng.internal.Parameters.handleParameters(Parameters.java:809)
+at org.testng.internal.Parameters.handleParameters(Parameters.java:734)
+at org.testng.internal.invokers.ParameterHandler.handleParameters(ParameterHandler.java:72)
+at org.testng.internal.invokers.ParameterHandler.createParameters(ParameterHandler.java:51)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:949)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.nio.file.NoSuchFileException: C:\Users\ASUS\Desktop\E_commerce_appium_framework\src\test\java\org\rahulshettyacademy\testData\eCommerce.json
+at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85)
+at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+at java.base/sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:234)
+at java.base/java.nio.file.Files.newByteChannel(Files.java:380)
+at java.base/java.nio.file.Files.newByteChannel(Files.java:432)
+at java.base/java.nio.file.spi.FileSystemProvider.newInputStream(FileSystemProvider.java:420)
+at java.base/java.nio.file.Files.newInputStream(Files.java:160)
+at org.apache.commons.io.FileUtils.lambda$readFileToString$14(FileUtils.java:2768)
+at org.apache.commons.io.IOUtils.toString(IOUtils.java:3204)
+at org.apache.commons.io.IOUtils.toString(IOUtils.java:3179)
+at org.apache.commons.io.FileUtils.readFileToString(FileUtils.java:2768)
+at Android_Utils.AppiumUtils.getJsonData(AppiumUtils.java:31)
+at Android_Tests.eCommerce_tc_4_Hybrid.getData(eCommerce_tc_4_Hybrid.java:58)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:86)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodNoCheckedException(MethodInvocationHelper.java:54)
+... 25 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.RuntimeException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FillForm -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Android_Tests.eCommerce_tc_4_Hybrid@6f19ac19]" started-at="2025-09-12T02:26:45 IST" name="tearDown" finished-at="2025-09-12T02:26:45 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Android_Tests.eCommerce_tc_4_Hybrid -->
+    </test> <!-- End to end Framework Test -->
+    <test started-at="2025-09-12T02:26:45 IST" name="Error Validations Test" finished-at="2025-09-12T02:27:33 IST" duration-ms="47902">
+      <class name="Android_Tests.eCommerce_test_2">
+        <test-method is-config="true" signature="configureAppium()[pri:0, instance:Android_Tests.eCommerce_test_2@479460a6]" started-at="2025-09-12T02:26:45 IST" name="configureAppium" finished-at="2025-09-12T02:27:30 IST" duration-ms="45024" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configureAppium -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Android_Tests.eCommerce_test_2@479460a6]" started-at="2025-09-12T02:27:30 IST" name="tearDown" finished-at="2025-09-12T02:27:33 IST" duration-ms="2874" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Android_Tests.eCommerce_test_2 -->
+    </test> <!-- Error Validations Test -->
+  </suite> <!-- Suite -->
+</testng-results>

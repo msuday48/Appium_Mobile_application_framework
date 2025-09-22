@@ -1,0 +1,28 @@
+08:17:53.280 [main] INFO  c.b.launchers.LaunchMavenCommand - Executing maven archetype command - browserstack-sdk-archetype-integrate
+08:17:53.342 [main] INFO  c.b.launchers.LaunchMavenCommand - The maven properties for launcher are [archetypeArtifactId=browserstack-sdk-archetype-integrate, BROWSERSTACK_ACCESS_KEY=FbG6XqyBuyTQdu1EhMtt, groupId=com.browserstack, BROWSERSTACK_APP=bs://sample.app, BROWSERSTACK_FRAMEWORK=java, version=1.0, PROJECT_NAME=BrowserStack Sample, archetypeVersion=1.5, archetypeGroupId=com.browserstack, artifactId=java-archetype-integrate, BROWSERSTACK_USERNAME=udayms_p47wdj, BUILD_NAME=browserstack build, BROWSERSTACK_SOURCE=java:appium-eclipse:v1.0.10]
+08:18:17.273 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+08:18:17.275 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+08:18:17.280 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/E_commerce_appium_framework_Cloud
+08:18:17.282 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+08:18:17.282 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+08:18:17.286 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/E_commerce_appium_framework_Cloud
+09:33:49.132 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+09:33:49.133 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+09:33:49.135 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/E_commerce_appium_framework_Cloud
+09:33:49.136 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+09:33:49.136 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+09:33:49.139 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/E_commerce_appium_framework_Cloud
+09:39:04.804 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+09:39:04.804 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+09:39:04.809 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/E_commerce_appium_framework_Cloud
+09:39:04.812 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+09:39:04.813 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+09:39:04.816 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/E_commerce_appium_framework_Cloud
+09:39:21.621 [Worker-68: Launching Executing test in C__Users_ASUS_Desktop_E_commerce_appium_framework_Cloud] INFO  c.b.BrowserStackPluginActivator - The previous launch removed.
+09:45:03.080 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+09:45:03.080 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+09:45:03.086 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/E_commerce_appium_framework_Cloud
+09:45:03.088 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+09:45:03.088 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+09:45:03.091 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/E_commerce_appium_framework_Cloud
+10:40:13.839 [Framework stop - Equinox Container: 2a06e801-2097-497a-9629-8911c9b7d7ad] INFO  c.b.BrowserStackPluginActivator - Stopping BrowserStack Plugin...
